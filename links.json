@@ -1,0 +1,62 @@
+[
+  {
+    "id": "tien-do-ca-nhan",
+    "khu_vuc": "cua_toi",
+    "nhom": "Tiến độ công việc",
+    "ten": "Tiến độ công việc của tôi",
+    "mo_ta": "Bảng theo dõi các đầu việc đang làm (dữ liệu mẫu)",
+    "url": "https://docs.google.com/spreadsheets/d/EXAMPLE_TIEN_DO/edit",
+    "quyen": "Chỉ tôi xem",
+    "ngay_cap_nhat": "2026-12-20"
+  },
+  {
+    "id": "nipcare-order-thiet-ke",
+    "khu_vuc": "cua_toi",
+    "nhom": "Nipcare",
+    "ten": "Order thiết kế",
+    "mo_ta": "Danh sách order thiết kế (dữ liệu mẫu)",
+    "url": "https://docs.google.com/spreadsheets/d/EXAMPLE_NIPCARE_ORDER/edit",
+    "quyen": "Chỉ tôi xem",
+    "ngay_cap_nhat": "2026-12-19"
+  },
+  {
+    "id": "phan-cong-thanh-vien-a",
+    "khu_vuc": "phan_cong",
+    "nhom": "Thành viên A",
+    "ten": "File công việc riêng",
+    "mo_ta": "File riêng của Thành viên A (dữ liệu mẫu)",
+    "url": "https://docs.google.com/spreadsheets/d/EXAMPLE_THANH_VIEN_A/edit",
+    "quyen": "Chỉ người phụ trách",
+    "ngay_cap_nhat": "2026-12-18"
+  },
+  {
+    "id": "phan-cong-thanh-vien-b",
+    "khu_vuc": "phan_cong",
+    "nhom": "Thành viên B",
+    "ten": "File công việc riêng",
+    "mo_ta": "File riêng của Thành viên B (dữ liệu mẫu)",
+    "url": "https://docs.google.com/spreadsheets/d/EXAMPLE_THANH_VIEN_B/edit",
+    "quyen": "Chỉ người phụ trách",
+    "ngay_cap_nhat": "2026-12-18"
+  },
+  {
+    "id": "phan-cong-thanh-vien-c",
+    "khu_vuc": "phan_cong",
+    "nhom": "Thành viên C",
+    "ten": "File công việc riêng",
+    "mo_ta": "File riêng của Thành viên C (dữ liệu mẫu)",
+    "url": "https://docs.google.com/spreadsheets/d/EXAMPLE_THANH_VIEN_C/edit",
+    "quyen": "Chỉ người phụ trách",
+    "ngay_cap_nhat": "2026-12-17"
+  },
+  {
+    "id": "phan-cong-thanh-vien-d",
+    "khu_vuc": "phan_cong",
+    "nhom": "Thành viên D",
+    "ten": "File công việc riêng",
+    "mo_ta": "Chưa có link cho mục mẫu này, dùng để xem cách hiển thị khi thiếu url",
+    "url": "",
+    "quyen": "Chỉ người phụ trách",
+    "ngay_cap_nhat": "2026-12-15"
+  }
+]

@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="robots" content="noindex, nofollow">
+  <title>Tra cứu link công việc · MASTER PROJECT QUÝ IV 2026</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header class="site-header">
+    <h1>Tra cứu link công việc</h1>
+    <p class="sub">MASTER PROJECT QUÝ IV 2026 · Trang này chỉ để mở nhanh các file, không chứa dữ liệu công việc.</p>
+  </header>
+
+  <main class="container">
+    <section class="toolbar" aria-label="Tìm kiếm và lọc">
+      <input type="search" id="searchInput" placeholder="Tìm theo tên..." aria-label="Tìm theo tên">
+      <div class="filters" role="group" aria-label="Lọc theo khu vực">
+        <button type="button" class="filter-btn is-active" data-filter="tat_ca" aria-pressed="true">Tất cả</button>
+        <button type="button" class="filter-btn" data-filter="cua_toi" aria-pressed="false">Của tôi</button>
+        <button type="button" class="filter-btn" data-filter="phan_cong" aria-pressed="false">Phân công nhân sự</button>
+      </div>
+    </section>
+
+    <div id="status" class="status" role="status"></div>
+
+    <section id="areaA" class="area" aria-labelledby="titleA">
+      <h2 id="titleA">A. Của tôi</h2>
+      <div id="listA"></div>
+    </section>
+
+    <section id="areaB" class="area" aria-labelledby="titleB">
+      <h2 id="titleB">B. Phân công nhân sự</h2>
+      <div id="listB" class="grid-cards"></div>
+    </section>
+  </main>
+
+  <div id="toast" class="toast" role="status" aria-live="polite"></div>
+
+  <script src="app.js"></script>
+</body>
+</html>
